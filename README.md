@@ -1,16 +1,54 @@
-## Hi there 👋
+# Hi there! 👋
 
-<!--
-**1BM23CS037/1BM23CS037** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Science Engineering student who enjoys building software that solves real-world problems. My interests span across Machine Learning, Artificial Intelligence, and Full-Stack Development, and I'm always excited to explore new technologies and improve my skills.
 
-Here are some ideas to get you started:
+## 🚀 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 Computer Science Engineering Student
+- 💡 Passionate about AI, Machine Learning, and Software Development
+- 🌱 Constantly learning and experimenting with new technologies
+- 🧩 Strong problem-solving mindset with a focus on clean, efficient code
+- 💻 Love building projects that combine creativity with technology
+
+## 💼 Technical Skills
+
+### Languages
+- Java
+- Python
+- C
+- JavaScript
+- HTML & CSS
+
+### Web Development
+- Node.js
+- Express.js
+- Flask
+- MongoDB
+- REST APIs
+
+### Core Computer Science
+- Data Structures & Algorithms
+- Object-Oriented Programming
+- Operating Systems
+- Database Management Systems
+
+### Interests
+- 🤖 Machine Learning
+- 🧠 Artificial Intelligence
+- 👁️ Computer Vision
+- 🌐 Full-Stack Development
+- 📊 Data-Driven Applications
+
+## 🌟 What I Enjoy
+
+- Building responsive and user-friendly web applications
+- Developing intelligent systems using Machine Learning
+- Solving algorithmic and real-world engineering problems
+- Learning modern development tools and best practices
+- Collaborating on innovative software projects
+
+## 📫 Let's Connect!
+
+I'm always open to learning, collaborating, and working on exciting projects. Feel free to connect and explore my repositories!
+
+⭐ *"Code, Learn, Build, Repeat."*
